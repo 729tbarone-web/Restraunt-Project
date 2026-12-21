@@ -1,6 +1,6 @@
 body {
     margin: 0;
-    background-color: ##d9bea1;
+    background-color: #d9bea1;
     font-family: Georgia, serif;
     color: #000000;
 }
@@ -12,7 +12,7 @@ body {
 }
 
 #footer {
-    background-color: #ffffff;
+    background-color: #fffbef;
     text-align: center;
     padding: 40px 20px;
     color: #000000;
@@ -27,7 +27,7 @@ body {
 }
 
 #appetizers {
-    background-color: #ffffff;
+    background-color: #fffbef;
 }
 
 #appetizers h2,
@@ -40,7 +40,7 @@ body {
 }
 
 #Entrees {
-    background-color: #ffffff;
+    background-color: #fffbef;
 }
 
 #Seafood {
@@ -57,7 +57,7 @@ body {
 
 .category ul {
     list-style: none;
-    padding: o;
+    padding: 0;
 }
 
 .category li {
